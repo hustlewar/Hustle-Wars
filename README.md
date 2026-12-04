@@ -1,2 +1,2 @@
-# Hustle Wars V3 — Mobile Edition
-Replace root index.html on the existing GitHub Pages repository. No build or dependencies. V3 reads V2 or V1 saves on the same origin if no V3 save exists. Original saves remain intact. Offline rewards use positive projected daily net prorated over up to eight real hours, credited on page load; local clock is not tamper resistant. Sound requires browser interaction. All currency fictional. Single player. Syntax and simulated DOM smoke tests only; real browser and mobile testing outstanding.
+# Hustle Wars V3.5 — Living City
+Upload all files at repository root. V3 save is read when V3.5 save does not exist. Positive daily business earnings are collected manually; offline earnings remain automatic. Timers use device time. PWA requires HTTPS and a successful initial online load. Single player, fictional currency.
