@@ -1,2 +1,3 @@
-# Hustle Wars — Isometric Edition
-Upload all six files to the existing GitHub Pages repository root, replacing same-name files. Uses the V4 save key and original migration logic. Canvas vector isometric graphics; simulated single-player economy. Mobile joystick and desktop WASD. Warehouse timing game, delivery navigation, shop management and life simulation. Browser/device testing still required. No backend.
+Hustle Wars V5 — The Come Up
+
+Upload all six files to the GitHub Pages root. Existing V4 save key retained; existing shop owners begin at the stocking mission. Story missions, NPC dialogue, pizza cooking and reselling added. Single player, local saves. Browser playtesting pending.
